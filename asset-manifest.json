@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/cfo-dashboard/static/css/main.e6c13ad2.css",
-    "main.js": "/cfo-dashboard/static/js/main.b50fd3ac.js",
-    "static/js/453.a032ba33.chunk.js": "/cfo-dashboard/static/js/453.a032ba33.chunk.js",
-    "index.html": "/cfo-dashboard/index.html",
-    "main.e6c13ad2.css.map": "/cfo-dashboard/static/css/main.e6c13ad2.css.map",
-    "main.b50fd3ac.js.map": "/cfo-dashboard/static/js/main.b50fd3ac.js.map",
-    "453.a032ba33.chunk.js.map": "/cfo-dashboard/static/js/453.a032ba33.chunk.js.map"
+    "main.css": "/static/css/main.e6c13ad2.css",
+    "main.js": "/static/js/main.fc6e6c7e.js",
+    "static/js/453.a032ba33.chunk.js": "/static/js/453.a032ba33.chunk.js",
+    "index.html": "/index.html",
+    "main.e6c13ad2.css.map": "/static/css/main.e6c13ad2.css.map",
+    "main.fc6e6c7e.js.map": "/static/js/main.fc6e6c7e.js.map",
+    "453.a032ba33.chunk.js.map": "/static/js/453.a032ba33.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.e6c13ad2.css",
-    "static/js/main.b50fd3ac.js"
+    "static/js/main.fc6e6c7e.js"
   ]
 }
